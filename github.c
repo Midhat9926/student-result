@@ -4,6 +4,7 @@ int main() {  //program to calculate percentage and grade
     float physics, chemistry, maths;
     printf("\n ENTER YOUR NAME : "); 
     scanf("%s", name);
+    printf("\n HELLO %s! Let's calculate your marks now...\n", name);
     
     printf("\n ENTER YOUR PHY MARKS : "); // your physics marks out of 100
     scanf("%f" , &physics);
